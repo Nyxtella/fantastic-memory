@@ -59,12 +59,12 @@
           <span>Project 02</span>
           <span>Mar – Apr 2026</span>
           <span>Term Project · NISER</span>
-          <span>Advisor: Anamitra Mukherjee</span>
+          <span>Advisor: Prof. Anamitra Mukherjee</span>
           <span>Collaborator: M. Hrishikesh</span>
         </div>
         <h1 class="case-hero__title">Studying the Hubbard Model and its Realization in Ultracold Atoms</h1>
         <p class="case-hero__lead">
-          A term project on the Hubbard model: how it behaves in a trapping potential, and how its structures could be seen in ultracold-atom experiments.
+          Term project on the Hubbard model: behaviour in quadratic trapping potential, nearly-degenerate solution, and heuristic outline of experimental observation.
         </p>
       </div>
     </section>
@@ -80,10 +80,14 @@
           <article class="timeline-stage" data-stage>
             <div class="timeline-node" aria-hidden="true"></div>
             <div class="timeline-card">
-              <p class="timeline-card__step">Stage 01 · Context</p>
+              <p class="timeline-card__step">Stage 01 · Introduction</p>
               <h2>The Hubbard model for cold atoms</h2>
-              <p>
-                Term project at NISER (March–April 2026), advised by Anamitra Mukherjee, on the Hubbard model and its realization with ultracold atoms.
+              <p>  
+              <ul class="tl-list">
+                <li>We start working on the normal Bose-Hubbard Hamiltonian, with a global quadratic potential V(r).</li>
+                <li>We define the spatially varying local chemical potential and use a mean-field decoupling on the hopping-term.</li>
+                <li>We determine the energy eigenvalues in terms of the on-site and chemical potential and notice a degeneracy when the chemical potential equals an integer multiple of the on-site potential.</li>
+              </ul>
               </p>
             </div>
           </article>
@@ -92,24 +96,17 @@
             <div class="timeline-node" aria-hidden="true"></div>
             <div class="timeline-card">
               <p class="timeline-card__step">Stage 02 · Method</p>
-              <h2>Mean-field analysis</h2>
+              <h2>Mean-field analysis and Non-Degenerate solution</h2>
               <p>
-                The Hubbard model was studied both analytically and numerically, using the mean-field approximation for a quadratic trapping potential.
-              </p>
-            </div>
-          </article>
-
-          <article class="timeline-stage" data-stage>
-            <div class="timeline-node" aria-hidden="true"></div>
-            <div class="timeline-card">
-              <p class="timeline-card__step">Stage 03 · Simulation</p>
-              <h2>Wedding cake and insulator shells</h2>
-              <p>
-                The system was simulated to arrive at the wedding-cake and insulator shell structures, together with the localized wavefunctions of the same.
+                <ul class="tl-list">
+                <li>We bring back the hopping and treat it perturbatively, expanding the energy in terms of the order parameter to the fourth order, of which the odd orders cancel.</li>
+                <li>The phase boundary is defined where the coefficient of the quadratic term takes the value 0.</li>
+                <li>This equation then gives a value of the chemical potential in the bulk Mott lobes.</li>
+                </ul>
               </p>
               <div class="stage-media">
-                <figure><img src="../assets/images/dp_set.png" alt="ODT setup render"><figcaption>The ODT & Imaging setup.</figcaption></figure>
-                <figure><img src="../assets/images/Dipole_phys.jpeg" alt="ODT setup"><figcaption>A render of the setup.</figcaption></figure>
+                <figure><img src="../assets/images/lattice_trap_potential.png" alt="lattice render"><figcaption>The quadratic potential landscape.</figcaption></figure>
+                <figure><img src="../assets/images/staircase_3d.png" alt="Wedding Cake"><figcaption>Wedding Cake Structure.</figcaption></figure>
               </div>
             </div>
           </article>
@@ -117,16 +114,20 @@
           <article class="timeline-stage" data-stage>
             <div class="timeline-node" aria-hidden="true"></div>
             <div class="timeline-card">
-              <p class="timeline-card__step">Stage 04 · Observables</p>
-              <h2>Experimental signatures</h2>
+              <p class="timeline-card__step">Stage 02 · Method</p>
+              <h2>Nearly-Degenerate Solution</h2>
               <p>
-                The corresponding experimental signatures were worked out for:
+                <ul class="tl-list">
+                <li>Using a finite value for the hopping, we use the Hilbert space encompassing the n and n+1 states and use them determine the eigenvalues of the Hamiltonian near the boundary.</li>
+                <li>Minimizing the energy yields an order parameter equation that predicts shell boundaries where the square of the modulus of the order parameter is 0. </li>
+                <li>Using the same, we can also determine the radii of the Mott insulating and superfluid shells.</li>
+                </ul>
               </p>
-              <ul class="tl-list">
-                <li>Time of flight (TOF)</li>
-                <li>Matter wave interferometry</li>
-                <li>Bragg spectroscopy</li>
-              </ul>
+              <div class="stage-media">
+                <figure><img src="../assets/images/mott_comparison.png" alt="Mott Lobes"><figcaption>Mott Lobes.</figcaption></figure>
+                <figure><img src="../assets/images/radial_profiles.png" alt="Radial Profiles"><figcaption>Radial Profiles.</figcaption></figure>
+                <figure><img src="../assets/images/Mott_Superfluid_Onion.png" alt="Mott-Superfluid shells"><figcaption>Shell structure of BEC in 3D.</figcaption></figure>
+              </div>
             </div>
           </article>
         </div>
