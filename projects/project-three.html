@@ -59,7 +59,7 @@
           <span>Project 03</span>
           <span>Sep – Nov 2024</span>
           <span>Term Project · NISER</span>
-          <span>Advisor: Anamitra Mukherjee</span>
+          <span>Advisor: Prof. Anamitra Mukherjee</span>
         </div>
         <h1 class="case-hero__title">Study of 2- and 3-Body Bound States</h1>
         <p class="case-hero__lead">
@@ -79,11 +79,20 @@
           <article class="timeline-stage" data-stage>
             <div class="timeline-node" aria-hidden="true"></div>
             <div class="timeline-card">
-              <p class="timeline-card__step">Stage 01 · Context</p>
+              <p class="timeline-card__step">Stage 01 · Introduction</p>
               <h2>Bound states in interaction-limited systems</h2>
               <p>
-                Term project at NISER (September–November 2024), advised by Anamitra Mukherjee, on 2- and 3-body bound states in Next-Nearest-Neighbor (NNN) interaction limited Hamiltonian systems.
+                Term project on 2- and 3-body bound states in Next-Nearest-Neighbor (NNN) Hamiltonians.
+                <ul class="tl-list">
+                <li>We study the NNN Hamiltonian computationally for 2- and 3-body bound states.</li>
+                <li>While a typical bound state is one which has an energy within the typical free particle energy spectrum, we modify our definition to account for the lowered energy of free particles scattering off of bound states.</li>
+                <li>We verify our results by comparing it with our reference paper, and attempt to extrapolate our results to positive energy values above the free-particle continuum.</li>
+                </ul>
               </p>
+              <div class="stage-media">
+                <figure><img src="../assets/images/three particle stability 2.png" alt="3 particle stability diagram"><figcaption>3 particle stability diagram.</figcaption></figure>
+                <figure><img src="../assets/images/two particle stability cmap (turbo) 1.png" alt="2 particle stability diagram"><figcaption>2 particle stability diagram.</figcaption></figure>
+              </div>
             </div>
           </article>
 
@@ -93,7 +102,12 @@
               <p class="timeline-card__step">Stage 02 · Method</p>
               <h2>Green's function equation of motion</h2>
               <p>
-                The bound states were studied using the Green's function equation of motion.
+                For a 2-body system on an infinite 1-D lattice:
+                <ul class="tl-list">
+                <li>We define a center of mass coordinate and choose an inter-particle separation (n) and a total momentum (k) over which the states are defined.</li>
+                <li>Acting on a |k, n> state with the Hamiltonian allows us to use the orthogonality relations to determine a system of equations for the Green's function.</li>
+                <li>Using the equations, we determine the energy spectra by explicitly calculating the roots [taking some assumptions].</li>
+                </ul>
               </p>
             </div>
           </article>
@@ -104,7 +118,15 @@
               <p class="timeline-card__step">Stage 03 · Analysis</p>
               <h2>Stability and phase separation diagrams</h2>
               <p>
-                The spectral function was used to determine bound state stability, and phase separation diagrams were created for such states.
+                For a 3-body system on an infinite 1-D lattice:
+                <ul class="tl-list">
+                <li>We repeat our previous work and define a center of mass coordinate and choose two inter-particle separations (n1, n2) and a total momentum (k).</li>
+                <li>Again, we act on the |k, n1, n2> state with the Hamiltonian and determine their system of equations.</li>
+                <li>Here, however, we diverge from our previous prescription and instead model it as a vector with coupled linear equations.</li>
+                <li>We observe that the Hamiltonian can reduce or increase the inter-particle distance by one. Hence, we now construct a solution using the action of the Hamiltonian, keeping only the terms that follow our separation rule.</li>
+                <li>From this, we can now construct the Green's function and the associated spectral function.</li>
+                </ul>
+                This approach can be applied for all particle numbers grater than 2, though we only calculated the spectra for 3 particles due to computational limitations.
               </p>
             </div>
           </article>
@@ -112,10 +134,10 @@
           <article class="timeline-stage" data-stage>
             <div class="timeline-node" aria-hidden="true"></div>
             <div class="timeline-card">
-              <p class="timeline-card__step">Stage 04 · Extension</p>
-              <h2>Beyond the continuum</h2>
+              <p class="timeline-card__step">Stage 04 · Reference</p>
+              <h2>Primary Reference</h2>
               <p>
-                The analysis included bound states above the continuum, and tried to find physical realizations of such systems.
+              We use the paper by Dr. Mona Berciu, titled <a href="https://doi.org/10.1103/PhysRevLett.107.246403">"Few-particle Green’s functions for strongly correlated systems on infinite lattices"</a>
               </p>
             </div>
           </article>
