@@ -57,12 +57,12 @@
       <div class="content-band__inner">
         <div class="case-hero__meta">
           <span>Project 04</span>
-          <span>Selected Project · NISER</span>
-          <span>Interferometry</span>
+          <span>Personal Project · Open Lab · NISER</span>
+          <span>Geometric Phase</span>
         </div>
         <h1 class="case-hero__title">Geometrical Phase using Mach&ndash;Zehnder Interferometry</h1>
         <p class="case-hero__lead">
-          A project that simulated and experimentally studied the geometrical phase using a Mach&ndash;Zehnder interferometric setup, later presented as a poster on geometric phase with Michelson interferometry.
+          A project that simulated and experimentally studied the geometrical phase of light using a Mach&ndash;Zehnder interferometric setup, later presented as a poster.
         </p>
       </div>
     </section>
@@ -78,11 +78,17 @@
           <article class="timeline-stage" data-stage>
             <div class="timeline-node" aria-hidden="true"></div>
             <div class="timeline-card">
-              <p class="timeline-card__step">Stage 01 &middot; Context</p>
+              <p class="timeline-card__step">Stage 01 &middot; Introduction</p>
               <h2>The geometrical phase</h2>
               <p>
-                A selected research project on the geometrical phase, carried out with interferometric techniques. Mach&ndash;Zehnder and Michelson interferometry, along with geometrical phase, are among the experimental techniques developed through this work.
+                A project on the geometrical phase of light, carried out using Mach&ndash;Zehnder interferometry.
               </p>
+              <ul class="tl-list">
+                <li>The project began as a study in the generation and detection of the geometric phase of light.</li>
+                <li>To study it, we used a Mach-Zehnder interferometer and used waveplates in on arm to facilitate our phase transformation [Q-H-Q and H-Q-Q], while the other arm was left unobstructed.</li>
+                <li>Using a subtracting amplifier to get rid of the noise common to both arms and are left with a clean signla we can study.</li>
+                <li>This work was done in collaboration with a good friend, <a href="https://hrishikesh-03.github.io" target="_blank" rel="noopener noreferrer">Hrishikesh Malladi</a>.</li>
+              </ul>
             </div>
           </article>
 
@@ -92,7 +98,14 @@
               <p class="timeline-card__step">Stage 02 &middot; Simulation</p>
               <h2>Simulating the phase</h2>
               <p>
-                The geometrical phase was simulated for a Mach&ndash;Zehnder interferometric arrangement.
+                The geometrical phase was defined as follows:
+              <ul class="tl-list">
+                <li>Using the Poincare sphere representation, we defined the components of the incident light as Stokes vectors on the sphere.</li>
+                <li>Using the Jones matrices for known optical components, we modeled the evolution of the polarization on the Poincare sphere.</li>
+                <li>Using the evolution of such systems over an arbitrarily parameterized space, we get an expression for the geometric phase in terms of the solid angle subtended by the path on the Poincare sphere..</li>
+                <li>We now get a relationship between the optical components and the geometric phase accrued and simulate its output.</li>
+              </ul>
+              Note: This approach works for both open and closed paths, since open paths can be closed by joining the endpoints using the shortest geodesic between the two.
               </p>
             </div>
           </article>
@@ -103,7 +116,13 @@
               <p class="timeline-card__step">Stage 03 &middot; Experiment</p>
               <h2>Mach&ndash;Zehnder interferometer</h2>
               <p>
-                The geometrical phase was studied experimentally using a Mach&ndash;Zehnder interferometric setup.
+                The Mach&ndash;Zehnder setup and the noise reduction was done as follows:
+              <ul class="tl-list">
+                <li>The waveplates in one arm of the MZI were actuated using a NEMA-17 stepper motor, driven using an A4988 motor driver through an Arduino Uno.</li>
+                <li>The high noise floor and complementary signal nature required the addition of the subtractive amplifier to the output of both arms, which removed most of the high frequency noise.</li>
+                <li>Some noise persisted, which was smoothened using a low pass filter.</li>
+                <li>Readings were finally automated and taken in 5 minute intervals due to laser intensity fluctuations.</li>
+              </ul>  
               </p>
             </div>
           </article>
@@ -111,10 +130,15 @@
           <article class="timeline-stage" data-stage>
             <div class="timeline-node" aria-hidden="true"></div>
             <div class="timeline-card">
-              <p class="timeline-card__step">Stage 04 &middot; Presentation</p>
-              <h2>Poster at NISER Open Lab</h2>
+              <p class="timeline-card__step">Stage 04 &middot; Outlook</p>
+              <h2>Last Call</h2>
               <p>
-                Presented as a poster, &ldquo;Study of Geometric Phase using Michelson Interferometry&rdquo;, at the NISER Open Lab (2025).
+              <ul class="tl-list">
+                <li>We wanted to move to a less noisy environment, since just the temperature fluctuation throughout the day was enough to throw off our readings.</li>
+                <li>While we did try to isolate the noise from the motor by mounting it on a separate optical table, it was not enough. Future implementations may look to utilize thicker foam or low-vibration motors.</li>
+                <li>Instead of a low pass filter, a lock-in amplifier may prove to be much more fruitful at isolating the required signal. Our attempts to make one were in vain and the one we had on hand didn't work, so I hope the ones after us have better luck.</li>
+              </ul>
+              While the data itself is very good [best readings clocking in at <5% in an extremely noisy environment!], there's a lot more work that needs to be done before we can move forward.
               </p>
             </div>
           </article>
